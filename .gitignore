@@ -1,0 +1,11 @@
+*
+!*/
+!/.gitignore
+!/README.md
+!/LICENSE
+!/docs/overview.png
+!/skills/ispace-notebooklm/SKILL.md
+!/skills/ispace-notebooklm/agents/openai.yaml
+!/skills/ispace-notebooklm/scripts/*.py
+!/skills/ispace-notebooklm/*requirements.txt
+!/tests/*.py

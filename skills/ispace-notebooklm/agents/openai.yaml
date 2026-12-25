@@ -1,0 +1,4 @@
+interface:
+  display_name: "课程录播到 NotebookLM"
+  short_description: "从授权 iSpace 课程批量转写录播，校准术语并导入 NotebookLM"
+  default_prompt: "请用 $ispace-notebooklm 按节转写我提供的课程录播，校对后导入指定的 NotebookLM 笔记本。"
